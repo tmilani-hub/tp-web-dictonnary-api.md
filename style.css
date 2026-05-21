@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+/*
+  font-family: "Lora", serif;
+  
+  font-family: "Inconsolata", monospace;
+  
+  font-family: "Inter", sans-serif;
+*/
+:root {
+	--color-black: rgba(5, 5, 5, 1);
+	--color-black-grey-low: rgba(31, 31, 31, 1);
+	--color-grey-low: rgba(45, 45, 45, 1);
+	--color-grey: rgba(58, 58, 58, 1);
+	--color-grey-white: rgba(117, 117, 117, 1);
+	--color-white-grey: rgba(233, 233, 233, 1);
+	--color-white-low: rgba(244, 244, 244, 1);
+	--color-white: rgba(255, 255, 255, 1);
+	--color-purple: rgba(164, 69, 237, 1);
+	--color-red: rgba(255, 82, 82, 1);
+	--font: "Lora", serif;
+}
+
+.lora {
+	font-family: "Lora", serif;
+}
+
+.inconsolata {
+	font-family: "Inconsolata", monospace;
+}
+
+.inter {
+	font-family: "Inter", sans-serif;
+}
+
+.heading-L {
+	font-size: 64px;
+	font-weight: 700;
+	letter-spacing: 0px;
+	line-height: 100%;
+}
+
+.heading-M {
+	font-size: 24px;
+	font-weight: 400;
+	letter-spacing: 0px;
+	line-height: 100%;
+}
+
+.heading-S {
+	font-size: 20px;
+	font-weight: 400;
+	letter-spacing: 0px;
+	line-height: 100%;
+}
+
+.body-M {
+	font-size: 18px;
+	font-weight: 400;
+	letter-spacing: 0px;
+	line-height: 24px;
+}
+
+.body-S {
+	font-size: 14px;
+	font-weight: 400;
+	letter-spacing: 0px;
+	line-height: 100%;
+}
+
+.search-container {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	background-color: var(--color-white-low);
+	border-radius: 16px;
+	padding: 12px 10px;
+}
+
+.INPsearch {
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.INPchekbox {
+	border-radius: 4px;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	font-family: var(--font);
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	justify-content: start;
+	gap: 20px;
+}
+
+header {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	padding: 12px;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	justify-content: center;
+	padding: 16px;
+}
+
+.div-header-body-html-doctype-document {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	gap: 14px;
+}
+
+.onHeigth {
+	width: 2px;
+	height: 30px;
+	border: none;
+	background-color: var(--color-white-grey);
+}
